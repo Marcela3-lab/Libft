@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
+/*   By: marcela <marcela@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 12:11:49 by marcebar          #+#    #+#             */
-/*   Updated: 2026/04/20 16:37:20 by marcebar         ###   ########.fr       */
+/*   Updated: 2026/04/20 21:33:53 by marcela          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ char *ft_strtrim(char const *s1, char const *set)
 {
 	int inicio;
 	int fim;
-	size_t len_set;
 	inicio = 0;
 	
 	while (s1[inicio] && ft_strchr(set,s1[inicio]))
@@ -25,8 +24,6 @@ char *ft_strtrim(char const *s1, char const *set)
 	}
 		
 	fim = ft_strlen(s1)-1 ;
-	int pedro = ft_strlen(set);
-	int  gabriel = (fim - pedro);
 
 	while(s1[fim] && ft_strchr(set,s1[fim])){
 
