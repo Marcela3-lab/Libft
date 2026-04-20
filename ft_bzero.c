@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marcela <marcela@student.42.fr>            +#+  +:+       +#+        */
+/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/04/14 22:55:33 by marcela           #+#    #+#             */
-/*   Updated: 2026/04/14 23:03:03 by marcela          ###   ########.fr       */
+/*   Created: 2026/04/15 10:18:15 by marcebar          #+#    #+#             */
+/*   Updated: 2026/04/20 11:27:26 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {
@@ -28,5 +28,12 @@ void	ft_bzero(void *s, size_t n)
 
 // int main()
 // {
-//     ft_bzero()
+//	int str[3];
+//	str[0] = 1;
+//	str[1] = 2;
+//	str[2] = 3;
+//printf("antes: %d%d%d\n", str[0],str[1],str[2]);
+//	ft_bzero(str, sizeof(str));
+//printf("depois: %d%d%d\n", str[0],str[1],str[2]);
+//	return (0);
 // }

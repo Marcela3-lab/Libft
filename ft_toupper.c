@@ -1,23 +1,28 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_isascii.c                                       :+:      :+:    :+:   */
+/*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marcela <marcela@student.42.fr>            +#+  +:+       +#+        */
+/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/04/14 18:32:17 by marcela           #+#    #+#             */
-/*   Updated: 2026/04/14 18:51:15 by marcela          ###   ########.fr       */
+/*   Created: 2026/04/16 12:52:29 by marcebar          #+#    #+#             */
+/*   Updated: 2026/04/20 11:29:01 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isascii(int c)
+#include "libft.h"
+
+int	ft_toupper(int c)
 {
-	if (c >= 0 && c <= 127)
-		return (1);
-	return (0);
+	if (c >= 'a' && c <= 'z')
+		return (c - 32);
+	return (c);
 }
 
-//  int main ()
-//  {
-//     ft_isascii(192);
-//  }
+//int main()
+//{
+//	char c;
+//	c = 'a';
+//	ft_toupper(c);
+//	printf("%c",c);
+//}

@@ -3,12 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marcela <marcela@student.42.fr>            +#+  +:+       +#+        */
+/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/04/14 18:37:38 by marcela           #+#    #+#             */
-/*   Updated: 2026/04/14 18:51:04 by marcela          ###   ########.fr       */
+/*   Created: 2026/04/15 10:16:09 by marcebar          #+#    #+#             */
+/*   Updated: 2026/04/20 11:27:51 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isprint(int c)
 {
