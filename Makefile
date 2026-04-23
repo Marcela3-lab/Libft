@@ -6,7 +6,7 @@
 #    By: marcela <marcela@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/04/13 12:16:10 by marcebar          #+#    #+#              #
-#    Updated: 2026/04/20 22:05:23 by marcela          ###   ########.fr        #
+#    Updated: 2026/04/24 00:40:16 by marcela          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,7 +38,12 @@ SRCS = \
 	ft_substr.c \
 	ft_tolower.c \
 	ft_toupper.c \
-	ft_split.c 
+	ft_split.c \
+	ft_lstnew.c \
+	ft_lstadd_front.c \
+	ft_lstsize.c \
+	ft_lstlast.c \
+	
 
 OBJS = $(SRCS:.c=.o)
 
