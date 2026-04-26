@@ -6,7 +6,7 @@
 /*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 09:10:11 by marcebar          #+#    #+#             */
-/*   Updated: 2026/04/20 14:19:48 by marcebar         ###   ########.fr       */
+/*   Updated: 2026/04/26 16:10:53 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,31 +14,36 @@
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	size_t		i;
-	char		*sub;
-	size_t		len_s;
+	size_t	i;
+	size_t	len_s;
+	char	*sub;
 
-	i = 0;
-	len_s = 0;
-	sub = NULL;
+	if (!s)
+		return (NULL);
 	len_s = ft_strlen(s);
 	if (start >= len_s)
 	{
-		sub[i] = '\0';
-		return (malloc(1));
+		sub = malloc(1);
+		if (!sub)
+			return (NULL);
+		sub[0] = '\0';
+		return (sub);
 	}
-	if (len > (len_s - start))
+	if (len > len_s - start)
 		len = len_s - start;
-	sub = malloc((len + 1) * sizeof(char));
-	if (!sub || !s)
+	sub = malloc(len + 1);
+	if (!sub)
 		return (NULL);
+	i = 0;
 	while (i < len)
 	{
-		sub[i++] = s[start++];
+		sub[i] = s[start + i];
+		i++;
 	}
 	sub[i] = '\0';
 	return (sub);
 }
+
 //int main ()
 //{
 //	char *string = "marcela";

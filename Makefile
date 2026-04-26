@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: marcela <marcela@student.42.fr>            +#+  +:+       +#+         #
+#    By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/04/13 12:16:10 by marcebar          #+#    #+#              #
-#    Updated: 2026/04/24 00:40:16 by marcela          ###   ########.fr        #
+#    Updated: 2026/04/26 15:46:22 by marcebar         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -20,6 +20,7 @@ SRCS = \
 	ft_isalpha.c \
 	ft_isdigit.c \
 	ft_isprint.c \
+	ft_isascii.c \
 	ft_memchr.c \
 	ft_memcmp.c \
 	ft_memcpy.c \
@@ -39,12 +40,23 @@ SRCS = \
 	ft_tolower.c \
 	ft_toupper.c \
 	ft_split.c \
+	ft_itoa.c \
+	ft_strmapi.c \
+	ft_striteri.c \
+	ft_putchar_fd.c \
+	ft_putstr_fd.c \
+	ft_putendl_fd.c \
+	ft_putnbr_fd.c \
 	ft_lstnew.c \
 	ft_lstadd_front.c \
 	ft_lstsize.c \
 	ft_lstlast.c \
+	ft_lstadd_back.c \
+	ft_lstdelone.c \
+	ft_lstclear.c \
+	ft_lstiter.c \
+	ft_lstmap.c 
 	
-
 OBJS = $(SRCS:.c=.o)
 
 CC = cc
@@ -68,3 +80,4 @@ fclean: clean
 re: fclean all
 
 .PHONY: all clean fclean re
+

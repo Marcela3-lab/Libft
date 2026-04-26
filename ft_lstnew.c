@@ -3,32 +3,33 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marcela <marcela@student.42.fr>            +#+  +:+       +#+        */
+/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/04/23 19:54:23 by marcela           #+#    #+#             */
-/*   Updated: 2026/04/24 00:02:59 by marcela          ###   ########.fr       */
+/*   Created: 2026/04/23 15:38:50 by marcebar          #+#    #+#             */
+/*   Updated: 2026/04/26 14:34:07 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstnew(void *content)
+t_list	*ft_lstnew(void *content)
 {
-    t_list *new;
-    
-    new = (t_list*) malloc(sizeof(t_list));
-    if (!new)
-        return NULL;
-    
-    new->content = content;
-    new->next = NULL;
-    
-    return new;
+	t_list	*no1;
+
+	no1 = (t_list *) malloc(sizeof(t_list));
+	if (!no1)
+		return (NULL);
+	no1 -> content = content;
+	no1 -> next = NULL;
+	return (no1);
 }
 
-// int main ()
+// int main()
 // {
-//     t_list *new1;
-//     new1 = ft_lstnew("3");
-//     printf("%s",(char *)new1->content);
+// 	int content = 12;
+// 	int content2 = 20;
+// 	t_list *node1 = ft_lstnew(content);
+// 	t_list *node2 = ft_lstnew(content2);
+// 	node1->next = node2;
+// 	printf("%d", node1->next->content);
 // }

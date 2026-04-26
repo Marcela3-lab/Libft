@@ -6,7 +6,7 @@
 /*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/15 11:07:17 by marcebar          #+#    #+#             */
-/*   Updated: 2026/04/20 11:28:03 by marcebar         ###   ########.fr       */
+/*   Updated: 2026/04/26 10:27:08 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,16 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t			i;
-	unsigned char	*dest1;
-	unsigned char	*src1;
+	size_t		i;
+	char		*dest1;
+	const char	*src1;
 
 	i = 0;
-	dest1 = (unsigned char *)dest;
-	src1 = (unsigned char *)src;
-	while (i <= n)
+	dest1 = (char *)dest;
+	src1 = (char *)src;
+	if (!dest && !src)
+		return (NULL);
+	while (i < n)
 	{
 		dest1[i] = src1[i];
 		i++;
@@ -29,12 +31,12 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-//int main()
-//{
-//	char a[] = "ola";
-//	char b[4];
+// int main()
+// {
+// 	char a[] = "ola";
+// 	char b[4];
 
-//	ft_memcpy(b, a, 4);
+// 	ft_memcpy(b, a, 4);
 
-//	printf("%s\n", b);
-//}
+// 	printf("%s\n", b);
+// }

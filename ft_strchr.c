@@ -6,7 +6,7 @@
 /*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/16 14:10:30 by marcebar          #+#    #+#             */
-/*   Updated: 2026/04/20 15:55:45 by marcebar         ###   ########.fr       */
+/*   Updated: 2026/04/21 17:03:38 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	 
 	int	i;
 
 	i = 0;

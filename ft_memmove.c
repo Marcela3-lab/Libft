@@ -6,7 +6,7 @@
 /*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/15 11:56:09 by marcebar          #+#    #+#             */
-/*   Updated: 2026/04/20 11:28:06 by marcebar         ###   ########.fr       */
+/*   Updated: 2026/04/21 18:04:03 by marcebar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,11 +40,11 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-//int	main(void)
-//{
-//	char	str[] = "abcdef";
+// int	main(void)
+// {
+// 	char	str[] = "abcdef";
 
-//	ft_memmove(str + 2, str, 4);
-//	printf("str: %s\n", str);
-//	return (0);
-//}
+// 	ft_memmove(str + 2, str, 4);
+// 	printf("str: %s\n", str);
+// 	return (0);
+// }
